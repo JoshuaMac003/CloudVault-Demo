@@ -1,0 +1,16 @@
+{
+  "name": "cloudvault",
+  "private": true,
+  "version": "2.0.0-demo",
+  "description": "CloudVault — premium demo SaaS (Node + npm only)",
+  "scripts": {
+    "dev": "npm run dev --prefix client",
+    "build": "npm run build --prefix client",
+    "preview": "npm run preview --prefix client",
+    "install:client": "npm install --prefix client",
+    "postinstall": "npm install --prefix client"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
